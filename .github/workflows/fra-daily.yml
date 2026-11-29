@@ -1,4 +1,4 @@
-name: fra_daily
+name: fra-daily
 
 on:
   # schedule:
@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  fra_daily:
+  fra-daily:
     runs-on: ubuntu-latest
 
     steps:
