@@ -13,7 +13,7 @@ jobs:
       - name: Clone private repo
         env:
           GITHUB_TOKEN: ${{ secrets.PRIVATE_REPO_TOKEN }}
-        run: git clone https://x-access-token:${GITHUB_TOKEN}@github.com/iamCristYE/nogifes-fes.git
+        run: git clone https://x-access-token:${GITHUB_TOKEN}@github.com/tatamu-fold/nogifes-fes.git
 
       - uses: actions/setup-python@v5
         with:
@@ -60,7 +60,7 @@ jobs:
           node-version: '18.17.1'
 
       - name: Clone private repo
-        run: git clone https://x-access-token:${{ secrets.PRIVATE_REPO_TOKEN }}@github.com/iamCristYE/nogifes-fes.git
+        run: git clone https://x-access-token:${{ secrets.PRIVATE_REPO_TOKEN }}@github.com/tatamu-fold/nogifes-fes.git
 
       - name: Install tools
         run: |
@@ -94,7 +94,7 @@ jobs:
         run: |
           git config --global user.email "example@example.com"
           git config --global user.name "GitHub Actions"
-          git remote set-url origin https://iamCristYe:${{ secrets.PRIVATE_REPO_TOKEN }}@github.com/iamCristYe/nogifes-fes.git
+          git remote set-url origin https://tatamu-fold:${{ secrets.PRIVATE_REPO_TOKEN }}@github.com/tatamu-fold/nogifes-fes.git
           git add index.json
           git commit -m "Indexes updated (v1 Windows)." || true
           git push
@@ -107,7 +107,7 @@ jobs:
       - name: Clone private repo
         env:
           GITHUB_TOKEN: ${{ secrets.PRIVATE_REPO_TOKEN }}
-        run: git clone https://x-access-token:${GITHUB_TOKEN}@github.com/iamCristYE/nogifes-fes.git
+        run: git clone https://x-access-token:${GITHUB_TOKEN}@github.com/tatamu-fold/nogifes-fes.git
 
       - uses: actions/setup-python@v5
         with:
@@ -154,7 +154,7 @@ jobs:
           node-version: '18.17.1'
 
       - name: Clone private repo
-        run: git clone https://x-access-token:${{ secrets.PRIVATE_REPO_TOKEN }}@github.com/iamCristYE/nogifes-fes.git
+        run: git clone https://x-access-token:${{ secrets.PRIVATE_REPO_TOKEN }}@github.com/tatamu-fold/nogifes-fes.git
 
       - name: Install tools
         run: |
@@ -188,7 +188,7 @@ jobs:
         run: |
           git config --global user.email "example@example.com"
           git config --global user.name "GitHub Actions"
-          git remote set-url origin https://iamCristYe:${{ secrets.PRIVATE_REPO_TOKEN }}@github.com/iamCristYe/nogifes-fes.git
+          git remote set-url origin https://tatamu-fold:${{ secrets.PRIVATE_REPO_TOKEN }}@github.com/tatamu-fold/nogifes-fes.git
           git add index.json
           git commit -m "Indexes updated (v2 Windows)." || true
           git push
