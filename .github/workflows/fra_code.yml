@@ -1,4 +1,4 @@
-name: fra_code
+name: fra-code
 
 on:
 
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  fra_code:
+  fra-code:
     runs-on: ubuntu-latest
 
     steps:
